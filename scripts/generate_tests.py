@@ -55,7 +55,7 @@ Write the complete test file now:"""
     return call_ollama(prompt)
 
 if __name__ == "__main__":
-    print("⏳ Generating tests via Ollama...")
+    print("Generating tests via Ollama...")
     tests = generate_tests(JIRA_STORY)
 
     # Strip markdown fences if model adds them anyway
@@ -63,5 +63,5 @@ if __name__ == "__main__":
 
     with open("tests/test_calculator.py", "w") as f:
         f.write(tests)
-    print("✅ Tests saved to tests/test_calculator.py")
+    print("Tests saved to tests/test_calculator.py")
     print(tests)

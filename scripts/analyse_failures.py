@@ -18,7 +18,7 @@ def analyse_failures():
     failed = [t for t in results.get("tests", []) if t["outcome"] == "failed"]
 
     if not failed:
-        print("✅ All tests passed — nothing to analyse!")
+        print(" All tests passed — nothing to analyse!")
         return
 
     failures_text = json.dumps(failed, indent=2)
@@ -38,7 +38,7 @@ Provide a clear, concise analysis:"""
     with open("reports/failure_analysis.md", "w") as f:
         f.write(analysis)
 
-    print("✅ Analysis saved to reports/failure_analysis.md")
+    print("Analysis saved to reports/failure_analysis.md")
     print(analysis)
 
 if __name__ == "__main__":
